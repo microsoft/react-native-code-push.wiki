@@ -1,0 +1,13 @@
+We've been able to make a lot of progress on the client consumption experience in the last few months (thanks to all of the amazing feedback we've received), but we definitely have a lot more work to do! The following is a list of pending ideas/todos that we know we need to do, and plan on tackling over the next couple of months:
+
+1. Add reporting that notifies the CodePush server every time an end-user successfully installs a new update and/or is automatically rolled back to a previous update. This will allow better monitoring capabilities for dev from the CLI (e.g. I released something I didn't mean to, did anyone install it yet?).
+
+1. Add an NPM post install hook that uses [RNPM](https://github.com/rnpm/rnpm) to do much of the iOS/Android installation automatically. This will make setting up new apps much easier.
+
+1. Add a declarative way to enable calling `sync` automatically on app start, resume, on an interval, etc. Possibly a new `Info.plist` property and an extra constructor parameter for Android?
+
+1. Enable displaying the update prompt after the download completes when calling `sync`. This way the dialog can determine whether the end-user wants to restart immediately or not, as opposed to deciding whether to perform the download or not.
+
+1. Enable configuring basic throttling when calling the `sync` method so that you can delay showing update prompts after binary installations, prevent showing update prompts too frequently, etc.
+
+1. Add a new property to `LocalPackage` that indicates whether it is the current update due to another update having been automatically rolled back (e.g. `wasRolledBackTo`?).
