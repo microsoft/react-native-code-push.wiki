@@ -6,8 +6,8 @@ We've been able to make a lot of progress on the client consumption experience i
 
 1. Add a declarative way to enable calling `sync` automatically on app start, resume, on an interval, etc. Possibly a new `Info.plist` property and an extra constructor parameter for Android?
 
-1. Enable displaying the update prompt *after* the download completes when calling `sync`, instead of being attempting the download. This way the dialog can determine whether the end-user wants to restart immediately or not, as opposed to deciding whether to perform the download or not.
+1. Enable displaying the update prompt *after* the download completes when calling `sync`, instead of before attempting the download. This way the dialog can determine whether the end-user wants to restart immediately or not, as opposed to deciding whether or not to perform the download/installation. This would enable another common app update experience that some apps use (e.g. VS Code).
 
 1. Enable configuring basic throttling when calling the `sync` method so that you can delay showing update prompts after binary installations, prevent showing update prompts too frequently, etc.
 
-1. Add a new property to `LocalPackage` that indicates whether it is the current update due to another update having been automatically rolled back (e.g. `wasRolledBackTo`?).
+1. Add a new property to the `LocalPackage` object returned by `getCurrentPackage` that indicates whether it represents the current update because a newer update crashed and was automatically rolled back.
