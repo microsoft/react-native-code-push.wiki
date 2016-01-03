@@ -4,6 +4,8 @@ We've been able to make a lot of progress on the client consumption experience i
 
 1. Add telemetry that notifies the CodePush server every time an end-user successfully installs a new update and/or is automatically rolled back to a previous update. This will allow better monitoring capabilities for dev from the CLI (e.g. I released something I didn't mean to, did anyone install it yet?).
 
+1. Expose the presence of an available update that requires updating the app from the store. This would accommodate both `checkForUpdate` and `sync`, and allow the developer to choose whether they wanted to prompt the end user to update from the store, as opposed to simply not getting the update.
+
 1. Add an NPM post install hook that uses [RNPM](https://github.com/rnpm/rnpm) to do much of the iOS/Android installation automatically. This will make setting up new apps much easier.
 
 1. Add a declarative way to enable calling `sync` automatically on app start, resume, on an interval, etc. Possibly a new `Info.plist` property and an extra constructor parameter for Android?
