@@ -1,4 +1,4 @@
-We've been able to make a lot of progress on the client consumption experience in the last few months (thanks to all of the amazing feedback we've received), but we definitely have a lot more work to do! The following is a list of pending ideas/todos that we know we need to do, and plan on tackling over the next couple of months:
+We've been able to make a lot of progress on the client consumption experience in the last few months (thanks to all of the amazing feedback we've received), but we definitely have a lot more work to do! The following is a list of pending ideas/todos that we know we need to do, and plan on tackling over the next couple of months (in no particular order):
 
 1. Add support for updating assets on Android. We are waiting for this [PR](https://github.com/facebook/react-native/pull/4527) to be merged into React Native itself to enable us to be able to do this.
 
