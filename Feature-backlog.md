@@ -1,10 +1,6 @@
 We've been able to make a lot of progress on the client consumption experience in the last few months (thanks to all of the amazing feedback we've received), but we definitely have a lot more work to do! The following is a list of pending ideas/todos that we know we need to do, and plan on tackling over the next couple of months (in no particular order):
 
-1. Add support for updating assets on Android. We are waiting for this [PR](https://github.com/facebook/react-native/pull/4527) to be merged into React Native itself to enable us to be able to do this.
-
 1. Add support for the plugin being run within the context of the React Native Playground runner, so that devs can easily prototype an app that uses CodePush.
-
-1. Add telemetry that notifies the CodePush server every time an end-user successfully installs a new update and/or is automatically rolled back to a previous update. This will allow better monitoring capabilities for dev from the CLI (e.g. I released something I didn't mean to, did anyone install it yet?).
 
 1. Expose the presence of an available update that requires updating the app from the store. This would accommodate both `checkForUpdate` and `sync`, and allow the developer to choose whether they wanted to prompt the end user to update from the store, as opposed to simply not getting the update.
 
