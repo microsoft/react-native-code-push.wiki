@@ -13,3 +13,7 @@ We've been able to make a lot of progress on the client consumption experience i
 1. Enable configuring basic throttling when calling the `sync` method so that you can delay showing update prompts after binary installations, prevent showing update prompts too frequently, etc.
 
 1. Add a new property to the `LocalPackage` object returned by `getCurrentPackage` that indicates whether it represents the current update because a newer update crashed and was automatically rolled back.
+
+1. Add a native API for reloading the app so that hybrid React Native apps (e.g. Android app with some embedded RN screens) can refresh their RN components programmatically.
+
+1. Support publishing the Android component of our plugin to a Maven repository
